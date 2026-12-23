@@ -1,0 +1,37 @@
+﻿dimension,dimension_col,category,total_enrollments,success_rate_pct,fail_rate_pct,withdrawn_rate_pct,at_risk_rate_pct,median_clicks,mean_assessment_score
+Pendidikan Tertinggi,highest_education,A Level or Equivalent,14045,52.03,19.27,28.69,47.97,656.0,73.37
+Pendidikan Tertinggi,highest_education,HE Qualification,4730,56.17,16.7,27.12,43.83,920.0,75.28
+Pendidikan Tertinggi,highest_education,Lower Than A Level,13158,38.85,26.04,35.11,61.15,465.0,70.62
+Pendidikan Tertinggi,highest_education,No Formal quals,347,29.68,27.38,42.94,70.32,265.0,64.84
+Pendidikan Tertinggi,highest_education,Post Graduate Qualification,313,65.5,10.86,23.64,34.5,1144.0,81.43
+Indeks Deprivation (IMD),imd_band_clean,0-10%,3311,35.16,27.67,37.18,64.84,368.0,68.85
+Indeks Deprivation (IMD),imd_band_clean,10-20%,3516,38.62,25.94,35.44,61.38,441.0,69.72
+Indeks Deprivation (IMD),imd_band_clean,20-30%,3654,40.75,23.1,36.15,59.25,482.0,71.04
+Indeks Deprivation (IMD),imd_band_clean,30-40%,3539,46.91,22.15,30.94,53.09,600.0,72.37
+Indeks Deprivation (IMD),imd_band_clean,40-50%,3256,46.59,21.41,32.0,53.41,534.5,72.83
+Indeks Deprivation (IMD),imd_band_clean,50-60%,3124,48.78,22.44,28.78,51.22,643.0,72.78
+Indeks Deprivation (IMD),imd_band_clean,60-70%,2905,51.91,18.52,29.57,48.09,696.0,73.52
+Indeks Deprivation (IMD),imd_band_clean,70-80%,2879,51.51,20.81,27.68,48.49,733.0,73.54
+Indeks Deprivation (IMD),imd_band_clean,80-90%,2762,54.06,17.92,28.02,45.94,723.0,75.11
+Indeks Deprivation (IMD),imd_band_clean,90-100%,2536,57.53,16.6,25.87,42.47,833.0,75.62
+Indeks Deprivation (IMD),imd_band_clean,Unknown,1111,65.71,13.05,21.24,34.29,1469.0,77.22
+Kelompok Usia,age_band,0-35,22870,45.03,22.86,32.12,54.97,526.0,71.86
+Kelompok Usia,age_band,35-55,9504,52.1,18.9,29.0,47.9,798.5,74.3
+Kelompok Usia,age_band,55<=,219,61.64,13.24,25.11,38.36,1701.0,76.33
+Jenis Kelamin,gender,F,14718,48.44,21.08,30.48,51.56,474.0,72.74
+Jenis Kelamin,gender,M,17875,46.19,22.09,31.72,53.81,760.0,72.54
+Disabilitas,disability,N,29429,48.18,21.54,30.28,51.82,618.0,72.92
+Disabilitas,disability,Y,3164,38.15,22.5,39.35,61.85,450.0,69.85
+Region,region,East Anglian Region,3340,48.98,20.9,30.12,51.02,600.0,73.03
+Region,region,East Midlands Region,2365,45.71,19.53,34.76,54.29,545.0,72.45
+Region,region,Ireland,1184,54.9,22.04,23.06,45.1,791.5,73.32
+Region,region,London Region,3216,42.35,23.13,34.51,57.65,511.5,70.94
+Region,region,North Region,1823,50.52,17.94,31.54,49.48,840.0,73.8
+Region,region,North Western Region,2906,40.19,24.23,35.58,59.81,491.0,70.98
+Region,region,Scotland,3446,48.96,24.72,26.32,51.04,763.0,74.31
+Region,region,South East Region,2111,51.49,17.76,30.74,48.51,607.0,74.32
+Region,region,South Region,3092,52.39,17.59,30.01,47.61,676.0,73.54
+Region,region,South West Region,2436,49.79,19.09,31.12,50.21,619.0,72.54
+Region,region,Wales,2086,45.16,29.72,25.12,54.84,509.5,71.62
+Region,region,West Midlands Region,2582,43.3,21.34,35.36,56.7,491.5,71.92
+Region,region,Yorkshire Region,2006,44.87,22.38,32.75,55.13,563.0,71.3
